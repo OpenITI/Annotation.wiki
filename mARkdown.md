@@ -2,8 +2,6 @@ The main goal of **OpenITI mARkdown** is to provide a simple system for tagging 
 
 **OpenITI mARkdown** is not meant to be a comprehensive standard, but rather a light-weight tagging scheme that renders texts machine readable and can be adapted to specific research tasks. The scheme consists of a set of unified patterns, but also includes custom patterns that facilitate analysis of specific types of data. These patterns can be divided into structural (unified), morphological (unified, customizable) and semantic (unified customizable, but also custom). The scheme currently accommodates a variety of research inquiries.
 
-<br><br>
-
 # Brief Description
 
 1. Texts in **OpenITI** are automatically converted into **OpenITI mARkdown**, and in most cases, only structural tagging is required—in other words, tagging headers of chapters, sections,  subsections and and other logical units. 
@@ -17,8 +15,6 @@ The main goal of **OpenITI mARkdown** is to provide a simple system for tagging 
 	3. If a logical unit is tagged correctly, the color of a tagged unit's header will change accordingly.
 
 **NB:** Tagging must be done through the collation of the electronic text of a book with the printed edition on which the electronic text is based. Most editions can be easily found online as PDF files (‘googling’ the title—in the original language—usually brings up a lot of results; PDFs are most likely to be on [Archive.org](https://archive.org/))
-
-{% include toc icon="gears" title="Table of Contents" %}
 
 # Detailed Description
 
@@ -42,14 +38,7 @@ After these two elements, the text of an edition begins. The first two elements 
 
 The screenshot below shows all thee main elements at the top of a **OpenITI mARkdown** file.
 
-<figure class="fit">
-	<a href="{{ site.url }}/images/mARkdown/mARkdown01.png" title="">
-	<img src="{{ site.url }}/images/mARkdown/mARkdown01.png">
-	</a>
-	<figcaption>
-		<b>OpenITI mARkdown</b>: the three main sections of a document.
-	</figcaption>
-</figure>
+![<b>OpenITI mARkdown</b>: the three main sections of a document](https://github.com/OpenITI/Annotation/raw/master/images/mARkdown01.png)
 
 # Text structure
 
